@@ -1,0 +1,1004 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米米影院_家庭私人影院定制方案_米米影院影音技术</title>
+<meta name="description" content="米米影院专注家庭私人影院整体定制，提供激光投影、杜比全景声、声学设计与安装调试一站式服务，覆盖整套影音方案与长期运维。">
+<meta name="keywords" content="米米影院,家庭影院,私人影院,激光投影,杜比全景声,影音定制">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="米米影院_家庭私人影院定制方案_米米影院影音技术">
+<meta property="og:description" content="米米影院专注家庭私人影院整体定制，激光投影、杜比全景声、声学设计与安装调试一站式服务。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2315233d'/%3E%3Ccircle cx='32' cy='32' r='16' fill='none' stroke='%23e8a33d' stroke-width='5'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23e8a33d'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#15233d;
+  --ink-soft:#31405c;
+  --brand:#1f6f8b;
+  --brand-deep:#0f4c60;
+  --accent:#e8a33d;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --line:#dce5ee;
+  --muted:#5d6b82;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,35,61,.09);
+  --shadow-lg:0 18px 48px rgba(21,35,61,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;
+  padding:.7rem 1.1rem;z-index:200;border-radius:0 0 10px 0;
+}
+.skip:focus{left:0;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:120;
+  background:rgba(244,247,250,.9);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  color:var(--brand-deep);
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  display:grid;place-items:center;color:var(--accent);font-size:.95rem;
+  box-shadow:0 4px 12px rgba(31,111,139,.35);
+}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);
+  font-size:1.05rem;line-height:1;
+}
+.nav{
+  display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;align-items:center;
+}
+.nav a{
+  padding:.42rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:rgba(31,111,139,.1);color:var(--brand-deep);transform:translateY(-1px);}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.btn-top{
+  background:var(--accent);color:#22303f;border:none;border-radius:10px;
+  padding:.5rem .95rem;font-weight:700;font-size:.92rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-top:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(232,163,61,.4);background:#f3b355;}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 480px at 78% -10%,rgba(232,163,61,.22),transparent 60%),
+    linear-gradient(160deg,#12203a 0%,#17364d 55%,#0f4c60 100%);
+  color:#eef4f9;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;
+  padding:clamp(2.6rem,6vw,5rem) 1.2rem clamp(2.4rem,5vw,4rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:2px;
+  color:var(--accent);border:1px solid rgba(232,163,61,.5);
+  padding:.2rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;
+  font-weight:800;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--accent);}
+.hero p{color:#c9d7e4;margin:0 0 1.6rem;max-width:34rem;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn-primary,.btn-ghost{
+  border-radius:12px;padding:.78rem 1.5rem;font-weight:700;font-size:.98rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;display:inline-block;
+}
+.btn-primary{background:var(--accent);color:#22303f;border:none;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,163,61,.42);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef4f9;border:1px solid rgba(255,255,255,.28);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid rgba(255,255,255,.16);position:relative;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.9rem 1rem;font-size:.85rem;color:#e6eef6;
+  background:linear-gradient(transparent,rgba(9,18,32,.85));
+}
+.hero-stats{
+  max-width:1180px;margin:0 auto;padding:0 1.2rem 2.4rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:.9rem 1rem;transition:transform .25s,background .25s;
+}
+.hero-stats div:hover{transform:translateY(-4px);background:rgba(255,255,255,.13);}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--accent);line-height:1.3;}
+.hero-stats span{font-size:.85rem;color:#b9cadb;}
+
+/* ---------- sections ---------- */
+main{display:block;}
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.4rem,5vw,4rem) 1.2rem;}
+.section-head{margin-bottom:1.8rem;max-width:46rem;}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.35;font-weight:800;
+}
+.section-head h2::after{
+  content:"";display:block;width:56px;height:4px;border-radius:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem;
+}
+.section-head p{color:var(--muted);margin:.9rem 0 0;}
+
+.band{background:linear-gradient(180deg,#eaf1f7,#f4f7fa);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* filter + search */
+.toolbar{
+  display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:220px;}
+.search-box input{
+  width:100%;padding:.66rem 2.4rem .66rem .95rem;border-radius:11px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:.95rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.16);outline:none;}
+.search-box .icon{position:absolute;right:.75rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem;}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.9rem;
+  transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.chip:hover{transform:translateY(-1px);border-color:var(--brand);color:var(--brand-deep);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.88rem;color:var(--muted);margin:0 0 1.2rem;}
+.filter-hint[hidden]{display:none;}
+
+/* scheme cards */
+.grid-cards{
+  display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(31,111,139,.4);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-tag{
+  align-self:flex-start;font-size:.76rem;letter-spacing:.5px;
+  background:rgba(31,111,139,.12);color:var(--brand-deep);border-radius:999px;padding:.14rem .62rem;
+}
+.card h3{margin:0;font-size:1.08rem;font-weight:750;}
+.card p{margin:0;color:var(--muted);font-size:.94rem;}
+.card .meta{display:flex;gap:.8rem;font-size:.85rem;color:var(--brand);margin-top:auto;padding-top:.5rem;}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.7rem;border-top:1px dashed var(--line);padding-top:.7rem;}
+.act{
+  border:1px solid var(--line);background:transparent;color:var(--ink-soft);
+  border-radius:9px;padding:.32rem .68rem;font-size:.84rem;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:rgba(31,111,139,.07);}
+.act.is-on{background:rgba(232,163,61,.18);border-color:var(--accent);color:#8a5c0c;}
+.empty-state{
+  grid-column:1/-1;background:var(--card);border:1px dashed var(--line);
+  border-radius:var(--radius);padding:2rem;text-align:center;color:var(--muted);
+}
+
+/* process */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.2rem;position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:rgba(31,111,139,.22);display:block;line-height:1;
+  margin-bottom:.4rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;}
+.step p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split figure img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.split h3{font-size:1.25rem;margin:0 0 .6rem;}
+.split ul{margin:.4rem 0 0;padding-left:1.1rem;color:var(--ink-soft);}
+.split li{margin-bottom:.45rem;}
+.kv{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin-top:1.2rem;}
+.kv div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;}
+.kv b{display:block;color:var(--brand-deep);font-size:1.05rem;}
+.kv span{font-size:.85rem;color:var(--muted);}
+
+/* reviews */
+.reviews{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.review:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.review-head{display:flex;align-items:center;gap:.7rem;}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-weight:700;font-size:1rem;
+}
+.review-head strong{display:block;font-size:.96rem;}
+.review-head span{font-size:.82rem;color:var(--muted);}
+.review p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.stars{color:var(--accent);letter-spacing:2px;}
+.review-extra{display:none;font-size:.9rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem;}
+.review-extra.is-open{display:block;}
+.link-btn{
+  background:none;border:none;padding:0;color:var(--brand);font-weight:600;font-size:.9rem;
+  text-decoration:underline;text-underline-offset:3px;
+}
+.link-btn:hover{color:var(--brand-deep);}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;
+  padding:1rem 1.1rem;font-weight:700;font-size:.99rem;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:background .2s;
+}
+.faq-q:hover{background:rgba(31,111,139,.06);}
+.faq-q .plus{color:var(--brand);font-weight:800;transition:transform .25s;}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{
+  display:none;padding:0 1.1rem 1.05rem;color:var(--muted);font-size:.94rem;
+  border-top:1px solid var(--line);
+}
+.faq-item.is-open .faq-a{display:block;padding-top:.85rem;}
+
+/* news */
+.news-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));}
+.news{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;transition:transform .25s,border-color .25s,box-shadow .25s;}
+.news:hover{transform:translateY(-4px);border-color:rgba(31,111,139,.4);box-shadow:var(--shadow);}
+.news time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.news h3{margin:.45rem 0 .5rem;font-size:1.03rem;}
+.news p{margin:0;color:var(--muted);font-size:.92rem;}
+
+/* cta band */
+.cta{
+  max-width:1180px;margin:clamp(1.4rem,3vw,2.2rem) auto;
+  background:linear-gradient(130deg,#123047,#1f6f8b 70%,#0f4c60);
+  color:#eef4f9;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.35rem,2.6vw,1.85rem);}
+.cta p{margin:0;color:#c4d5e3;max-width:38rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  padding:.7rem .9rem;border-radius:11px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;min-width:200px;
+}
+.cta-form input::placeholder{color:#b6c8d8;}
+.cta-form input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(232,163,61,.25);}
+.cta-note{font-size:.85rem;color:#a9bfd2;margin-top:.6rem;}
+
+/* footer */
+footer{background:#0e1c2e;color:#b9cadb;margin-top:2rem;}
+.footer-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2rem,4vw,3rem) 1.2rem 1.4rem;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+footer h3{color:#eef4f9;font-size:1rem;margin:0 0 .8rem;}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.92rem;}
+footer a:hover{color:var(--accent);}
+.footer-brand p{font-size:.92rem;color:#93a9bd;max-width:26rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);
+  max-width:1180px;margin:0 auto;padding:1rem 1.2rem 2rem;
+  font-size:.84rem;color:#7f95aa;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:300;box-shadow:var(--shadow-lg);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.back-top.is-show{opacity:1;pointer-events:auto;}
+.back-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.is-in{opacity:1;transform:none;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr;}
+  .cta{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    flex-basis:100%;flex-direction:column;align-items:stretch;
+    margin-left:0;gap:.2rem;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;
+    border-top:0 solid var(--line);
+  }
+  .nav.is-open{max-height:420px;border-top:1px solid var(--line);padding-top:.5rem;margin-top:.5rem;}
+  .nav a{padding:.6rem .7rem;}
+  .btn-top{margin-left:0;text-align:center;}
+  .hero-stats{grid-template-columns:1fr 1fr;padding-bottom:1.8rem;}
+  .kv{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr;}
+  .cta-form input{flex:1 1 100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"LocalBusiness",
+  "name":"米米影院",
+  "alternateName":"米米影院家庭影音定制",
+  "description":"米米影院提供家庭私人影院整体定制，涵盖激光投影、杜比全景声、声学设计与安装调试服务。",
+  "url":"https://www.mimiyingyuan.example/",
+  "telephone":"400-118-6650",
+  "priceRange":"¥¥¥",
+  "areaServed":{"@type":"Country","name":"中国"},
+  "knowsAbout":["家庭影院","私人影院","激光投影","杜比全景声","声学设计","影音定制"],
+  "makesOffer":[
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"家庭影院整体定制方案"}},
+    {"@type":"Offer","itemOffered":{"@type":"Service","name":"影音声学设计与调试"}}
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="米米影院首页">
+      <span class="logo-mark" aria-hidden="true">米</span>
+      <span>米米影院</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="siteNav" aria-expanded="false">☰ 菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <a href="#schemes" data-nav>定制方案</a>
+      <a href="#process" data-nav>服务流程</a>
+      <a href="#tech" data-nav>影音技术</a>
+      <a href="#reviews" data-nav>客户口碑</a>
+      <a href="#news" data-nav>品牌资讯</a>
+      <a href="#faq" data-nav>常见问题</a>
+      <a class="btn-top" href="#contact" data-nav>预约勘测</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">家庭影音 · 整体定制</span>
+        <h1>米米影院，让每一面墙都成为<span>私人影院</span>的银幕</h1>
+        <p>从客厅的一台激光投影，到独立影音室的杜比全景声系统，米米影院以勘测、设计、施工、调试、运维的完整链路，把院线级的观影体验搬进家中。我们相信好影音不止于器材，更在于空间、声学与光的配合。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#schemes">浏览定制方案</a>
+          <a class="btn-ghost" href="#contact">预约免费上门勘测</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="米米影院为家庭打造的暗调影音室，遮光幕布与环绕声道布局" loading="eager" width="900" height="675">
+        <figcaption>独立影音室案例 · 7.2.4 声道全景声布局</figcaption>
+      </figure>
+    </div>
+    <div class="hero-stats">
+      <div><b>12 年</b><span>影音空间设计与施工经验</span></div>
+      <div><b>2600+</b><span>已交付的家庭影院项目</span></div>
+      <div><b>48 小时</b><span>勘测至方案初稿响应</span></div>
+      <div><b>5 年</b><span>系统质保与上门调试</span></div>
+    </div>
+  </section>
+
+  <!-- SCHEMES -->
+  <section class="section reveal" id="schemes">
+    <div class="section-head">
+      <h2>米米影院定制方案一览</h2>
+      <p>不同户型、预算与观影习惯，对应不同的影音方案。以下方案均以实际勘测数据为准，可通过搜索与标签快速筛选适合您的方向。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <label class="skip" for="schemeSearch">搜索定制方案</label>
+        <input id="schemeSearch" type="search" placeholder="搜索方案，如“客厅”“全景声”“激光”" autocomplete="off">
+        <span class="icon" aria-hidden="true">🔍</span>
+      </div>
+      <div class="chips" role="group" aria-label="方案标签筛选">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="客厅" aria-pressed="false">客厅影院</button>
+        <button class="chip" data-filter="独立影音室" aria-pressed="false">独立影音室</button>
+        <button class="chip" data-filter="全景声" aria-pressed="false">全景声</button>
+        <button class="chip" data-filter="激光投影" aria-pressed="false">激光投影</button>
+      </div>
+    </div>
+    <p class="filter-hint" id="filterHint" hidden></p>
+
+    <div class="grid-cards" id="schemeGrid">
+      <article class="card" data-tags="客厅 激光投影" data-title="客厅影院轻改造激光投影方案">
+        <img src="https://images.unsplash.com/photo-1567767292278-a4f21aa2d36e?auto=format&fit=crop&w=700&q=70" alt="米米影院客厅影院轻改造方案，吊装白色激光投影与电动幕布" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-tag">客厅影院</span>
+          <h3>客厅影院轻改造 · 激光投影方案</h3>
+          <p>不动承重墙、不破坏吊顶，采用超短焦激光投影搭配抗光幕，白天开灯也能看清画面，适合 25–40㎡ 的常规客厅。</p>
+          <div class="meta"><span>预算区间 ¥3.8万起</span><span>工期 7 天</span></div>
+          <div class="card-actions">
+            <button class="act" data-like><span class="ic">♥</span> 点赞 <span class="num">128</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-copy="米米影院·客厅影院轻改造激光投影方案">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="独立影音室 全景声" data-title="独立影音室7.2.4杜比全景声方案">
+        <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=700&q=70" alt="米米影院独立影音室全景声方案，深色吸音墙面与嵌入式环绕音箱" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-tag">独立影音室</span>
+          <h3>独立影音室 · 7.2.4 杜比全景声</h3>
+          <p>以房间声学为起点，做浮筑地台、吸抛扩散处理与顶置声道布置，配合专业校准，让声音拥有清晰的高度与包围感。</p>
+          <div class="meta"><span>预算区间 ¥15万起</span><span>工期 25 天</span></div>
+          <div class="card-actions">
+            <button class="act" data-like><span class="ic">♥</span> 点赞 <span class="num">216</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-copy="米米影院·独立影音室7.2.4杜比全景声方案">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="客厅 全景声" data-title="客厅全景声回音壁升级方案">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=700&q=70" alt="米米影院客厅全景声回音壁升级方案，电视墙与声吧组合" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-tag">客厅影院</span>
+          <h3>客厅全景声 · 回音壁升级方案</h3>
+          <p>保留原有电视，以全景声回音壁、低音炮与后置环绕做环绕声扩展，适合已经装修完成、追求轻量化升级的家庭。</p>
+          <div class="meta"><span>预算区间 ¥2.2万起</span><span>工期 3 天</span></div>
+          <div class="card-actions">
+            <button class="act" data-like><span class="ic">♥</span> 点赞 <span class="num">94</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-copy="米米影院·客厅全景声回音壁升级方案">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="激光投影 客厅" data-title="超大尺寸激光投影家庭影院">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="米米影院超大尺寸激光投影家庭影院，墙面巨幕与观影沙发" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-tag">激光投影</span>
+          <h3>超大尺寸激光投影家庭影院</h3>
+          <p>120 英寸上门幕布搭配高亮激光光源与遮光系统，重点解决客厅采光与画面均匀度问题，让大屏观影真正落地。</p>
+          <div class="meta"><span>预算区间 ¥6.5万起</span><span>工期 10 天</span></div>
+          <div class="card-actions">
+            <button class="act" data-like><span class="ic">♥</span> 点赞 <span class="num">157</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-copy="米米影院·超大尺寸激光投影家庭影院">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="独立影音室 激光投影" data-title="复式阁楼私人影院改造">
+        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="米米影院复式阁楼私人影院改造项目，斜顶房间的吸音与灯光处理" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-tag">独立影音室</span>
+          <h3>复式阁楼 · 私人影院改造</h3>
+          <p>针对斜屋顶与不规则墙面，通过定制声学包与灯带造型处理反射，兼顾层高限制与观影沉浸感。</p>
+          <div class="meta"><span>预算区间 ¥11万起</span><span>工期 20 天</span></div>
+          <div class="card-actions">
+            <button class="act" data-like><span class="ic">♥</span> 点赞 <span class="num">73</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-copy="米米影院·复式阁楼私人影院改造">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="全景声 独立影音室" data-title="亲子影音室声光一体化方案">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="米米影院亲子影音室方案，柔光氛围灯与低反射地面铺装" loading="lazy" width="700" height="440">
+        <div class="card-body">
+          <span class="card-tag">亲子影音室</span>
+          <h3>亲子影音室 · 声光一体化方案</h3>
+          <p>把观影、游戏与音乐场景合并，通过场景预设一键切换，音量与灯光自动联动，兼顾通透感与包围感。</p>
+          <div class="meta"><span>预算区间 ¥8万起</span><span>工期 15 天</span></div>
+          <div class="card-actions">
+            <button class="act" data-like><span class="ic">♥</span> 点赞 <span class="num">112</span></button>
+            <button class="act" data-fav>☆ 收藏</button>
+            <button class="act" data-copy="米米影院·亲子影音室声光一体化方案">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section band reveal" id="process">
+    <div class="section-head">
+      <h2>米米影院五步交付流程</h2>
+      <p>家庭影院的成败往往在图纸阶段就已决定。米米影院把每个项目拆分为五个可控节点，每个节点都有明确的交付物与验收标准。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>上门勘测</h3>
+        <p>测量房间长宽高、门窗位置、墙体材质与电源条件，同时记录采光时段与家庭使用习惯，为后续设计提供真实数据。</p>
+      </div>
+      <div class="step">
+        <h3>方案设计</h3>
+        <p>输出坐席排布、视距计算、设备清单与声学处理示意，包含三维效果与预算明细，帮助客户在动工前看清最终形态。</p>
+      </div>
+      <div class="step">
+        <h3>声学施工</h3>
+        <p>按图完成地面浮筑、墙面吸抛扩散、吊顶灯槽与管线预埋，隐蔽工程全部拍照留档，方便后期维护检修。</p>
+      </div>
+      <div class="step">
+        <h3>系统集成</h3>
+        <p>完成投影、幕布、功放、音箱与中控的安装接线，理线槽与设备柜统一收口，保证外观整洁、操作简单。</p>
+      </div>
+      <div class="step">
+        <h3>调试交付</h3>
+        <p>进行声压校准、延时与相位调整、画面几何校正，现场演示多个使用场景，并留下运维手册与应急联系通道。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH -->
+  <section class="section reveal" id="tech">
+    <div class="section-head">
+      <h2>影音技术：决定观感的三件事</h2>
+      <p>屏幕尺寸、声场密度与房间声学，是家庭影院体验的三根支柱。米米影院在方案阶段就会把三者平衡到位，而不是让客户在成品堆叠里碰运气。</p>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>视距与幕布：先算清楚再买设备</h3>
+        <p>观影距离决定画面尺寸的上限，画面高度决定舒适的仰角。我们通常以画面高度的 2.5–3.5 倍作为参考视距，再结合房间纵深确定 100 至 150 英寸的幕布规格。投影亮度需要匹配幕布增益与环境遮光，激光光源因寿命长、亮度衰减平缓，更适合长期高频使用。</p>
+        <ul>
+          <li>画面几何校正与梯形失真控制，避免边缘模糊</li>
+          <li>遮光帘、深色墙面与天花吸光处理协同降低环境反射</li>
+          <li>幕布材质按环境光强弱选择，抗光与非抗光各有适用场景</li>
+        </ul>
+        <div class="kv">
+          <div><b>100–150 英寸</b><span>常见幕布尺寸区间</span></div>
+          <div><b>2500:1 以上</b><span>推荐对比度表现</span></div>
+          <div><b>≤ 35°</b><span>推荐的画面垂直视角</span></div>
+          <div><b>20 分钟</b><span>单次声场校准时长参考</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1502136969935-8d8eef54d77b?auto=format&fit=crop&w=800&q=70" alt="米米影院影音室技术细节，环绕音箱与吸音墙面组合特写" loading="lazy" width="800" height="640">
+      </figure>
+    </div>
+
+    <div class="split" style="margin-top:clamp(1.6rem,4vw,3rem);">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="米米影院声学处理示意，影音室内置灯带与扩散板设计" loading="lazy" width="800" height="640">
+      </figure>
+      <div>
+        <h3>声道与声学：好听的基础是安静与秩序</h3>
+        <p>环绕声的沉浸感来自声场连续性，而不是单纯增加音箱数量。米米影院会先处理房间的驻波与反射面，再布置前级、侧环绕、后环绕和顶置声道，形成从前到后的层次过渡。顶置声道的位置需要与坐席形成明确夹角，让高度信息落在观众的头顶区域。</p>
+        <ul>
+          <li>低音管理：将低频交由专门的低音炮与低切设计处理</li>
+          <li>反射控制：一次反射点做吸音或扩散，避免声音发糊</li>
+          <li>环境底噪：空调风口、门缝与线槽的串音一并排查</li>
+        </ul>
+        <div class="kv">
+          <div><b>5.1 / 7.1.4</b><span>主流声道架构</span></div>
+          <div><b>±2 dB</b><span>校准后的频响一致性目标</span></div>
+          <div><b>0.3 s 内</b><span>推荐的混响时间参考</span></div>
+          <div><b>多场景预设</b><span>观影、音乐、游戏一键切换</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section band reveal" id="reviews">
+    <div class="section-head">
+      <h2>来自真实项目的客户口碑</h2>
+      <p>每位客户的房间条件不同，我们更愿意分享他们遇到的问题，以及米米影院如何一步步解决。</p>
+    </div>
+    <div class="reviews">
+      <article class="review">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">陈</span>
+          <div><strong>陈先生 · 客厅影院</strong><span>2026 年 9 月 交付</span></div>
+        </div>
+        <div class="stars" aria-label="五星评价">★★★★★</div>
+        <p>原本担心客厅采光太强，白天看片画面会发灰。米米影院的方案用抗光幕加电动遮光帘，白天也能看清字幕，孩子上网课也能直接用大屏。</p>
+        <button class="link-btn" data-review-toggle aria-expanded="false">展开更多</button>
+        <div class="review-extra">施工期间每天都会发节点照片，线槽收口很整齐，投影和音响的开关被做成了同一个按键，家里老人也能用。</div>
+      </article>
+      <article class="review">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">林</span>
+          <div><strong>林女士 · 独立影音室</strong><span>2026 年 8 月 交付</span></div>
+        </div>
+        <div class="stars" aria-label="五星评价">★★★★★</div>
+        <p>一直觉得影音室就是摆几台设备，直到做完声学处理才发现差别。现在看动作片，低频干净不轰头，人声也清楚。</p>
+        <button class="link-btn" data-review-toggle aria-expanded="false">展开更多</button>
+        <div class="review-extra">调试当天师傅拿着测量仪来回调了快一小时，走之前把常用场景都试了一遍，还留了一张操作说明贴在设备柜门内侧。</div>
+      </article>
+      <article class="review">
+        <div class="review-head">
+          <span class="avatar" aria-hidden="true">周</span>
+          <div><strong>周先生 · 亲子影音室</strong><span>2026 年 7 月 交付</span></div>
+        </div>
+        <div class="stars" aria-label="四星评价">★★★★☆</div>
+        <p>观影和游戏共用一个空间，米米影院帮我做了场景切换，灯光和音量一起变化，孩子打完游戏也能一键恢复观影模式。</p>
+        <button class="link-btn" data-review-toggle aria-expanded="false">展开更多</button>
+        <div class="review-extra">唯一的小遗憾是工期比预期多两天，主要因为等待定制的扩散板发货，不过成品效果值得等待。</div>
+      </article>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section class="section reveal" id="news">
+    <div class="section-head">
+      <h2>米米影院品牌资讯</h2>
+      <p>设备迭代速度很快，我们把对行业变化的观察整理成简短的资讯，供正在筹备家庭影院的家庭参考。</p>
+    </div>
+    <div class="news-list">
+      <article class="news">
+        <time datetime="2026-11-18">2026-11-18</time>
+        <h3>激光投影亮度进入新阶段，家庭影院选型更从容</h3>
+        <p>新一代激光光源在亮度稳定性与散热噪音之间取得更好平衡，让客厅场景的投影选型不再局限于全暗环境。米米影院在近期方案中，已开始把激光投影作为客厅影院的主力机型推荐。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-10-27">2026-10-27</time>
+        <h3>全景声片源增多，顶置声道的价值被更多家庭看见</h3>
+        <p>随着流媒体平台对沉浸式音频的支持扩大，7.1.4 与 5.1.2 布局在中小型影音室里的性价比明显提升。米米影院提醒，顶置声道的位置必须先做图纸推演，避免吊顶开工后返工。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-09-15">2026-09-15</time>
+        <h3>米米影院上线远程运维通道，调试记录可追溯</h3>
+        <p>项目交付后，米米影院为客户保留完整的勘测数据、设备清单与校准记录。设备固件升级或使用疑问，可通过远程通道快速获得支持，减少上门等待时间。</p>
+      </article>
+      <article class="news">
+        <time datetime="2026-08-06">2026-08-06</time>
+        <h3>老房改造也能做家庭影院，关键是管线与承重</h3>
+        <p>不少客户担心老房子的墙体条件限制改造空间。米米影院的经验是优先规划明装与半暗装走线方案，配合轻量化的声学板件，在不影响结构安全的前提下实现有效的声音控制。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section band reveal" id="faq">
+    <div class="section-head">
+      <h2>常见问题解答</h2>
+      <p>关于家庭影院的前期准备、预算构成与后期维护，这些是客户在勘测阶段问得最多的问题。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家庭影院一定要有独立房间吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">不一定。客厅、书房甚至阁楼都可以形成有效的观影空间。关键是根据环境光、房间形状和使用时段选择合适的幕布与声道数量，独立房间能提供更好的遮光与声学控制，但并非必要条件。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">预算应该先花在哪些部分？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">我们建议优先保障画面尺寸与遮挡光的处理，其次是主声道与低音管理，最后再考虑氛围灯与装饰性声学板。声音和画面的基础质量决定长期观感，后期很难靠换线或调设置弥补。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">家里有小孩，声学材料是否安全环保？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">米米影院使用的吸音棉、扩散板与包覆面料均提供检测报告，施工完成后通风晾置，验收时会记录气味与安装牢固度，避免尖锐边角与松散填充材料。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已经装修好的房子还能做吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。我们会优先采用明装线槽、可拆卸声学包与活动式灯具，尽量不破坏原有墙面与吊顶；投影走线沿踢脚线或天花板阴角布置，通过同色线槽弱化存在感。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">交付后如果出现故障怎么办？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a">米米影院提供五年系统质保，覆盖施工与调试环节的问题。客服会在收到反馈后先做远程排查，需要上门时按预约时间安排，并保留本次维修记录以方便追溯。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta reveal" id="contact">
+    <div>
+      <h2>把您的客厅交给米米影院先测一次</h2>
+      <p>留下联系方式与所在城市，我们将安排顾问联系您，确认房间条件与需求后预约上门勘测。勘测与方案初稿均不收取费用。</p>
+      <p class="cta-note">服务时间：周一至周日 09:00–20:00 · 全国多数城市可安排上门</p>
+    </div>
+    <form class="cta-form" id="ctaForm" novalidate>
+      <label class="skip" for="ctaPhone">手机号码</label>
+      <input id="ctaPhone" type="tel" inputmode="tel" placeholder="请输入手机号码" required>
+      <button class="btn-primary" type="submit">预约勘测</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h3>米米影院</h3>
+      <p>米米影院专注家庭私人影院整体定制，覆盖激光投影、杜比全景声、声学设计与系统调试，为不同户型提供可落地、可维护的影音方案。</p>
+    </div>
+    <div>
+      <h3>方案入口</h3>
+      <ul>
+        <li><a href="#schemes">客厅影院方案</a></li>
+        <li><a href="#schemes">独立影音室方案</a></li>
+        <li><a href="#schemes">全景声升级改造</a></li>
+        <li><a href="#schemes">激光投影方案</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>服务信息</h3>
+      <ul>
+        <li><a href="#process">五步交付流程</a></li>
+        <li><a href="#tech">影音技术说明</a></li>
+        <li><a href="#reviews">客户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系我们</h3>
+      <ul>
+        <li>服务热线：400-118-6650</li>
+        <li>咨询邮箱：hello@mimiyingyuan.example</li>
+        <li>服务时段：09:00–20:00</li>
+        <li><a href="#contact">预约上门勘测</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 米米影院 · 家庭私人影院定制</span>
+    <span>本站内容用于品牌展示与方案说明</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('is-open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(siteNav.classList.contains('is-open')){
+        siteNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('is-show');
+    }, 2000);
+  }
+
+  /* ---------- search + tag filter ---------- */
+  var grid = document.getElementById('schemeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('schemeSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var hint = document.getElementById('filterHint');
+  var emptyState = document.createElement('div');
+  emptyState.className = 'empty-state';
+  emptyState.textContent = '没有找到匹配的方案，试试更换关键词，例如“客厅”“全景声”或“激光投影”。';
+  emptyState.hidden = true;
+  grid.appendChild(emptyState);
+
+  var activeTag = 'all';
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.dataset.tags || '';
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = title + ' ' + card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) > -1;
+      var qOk = q === '' || text.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    if(q !== '' || activeTag !== 'all'){
+      hint.hidden = false;
+      hint.textContent = '当前筛选：' + (activeTag === 'all' ? '全部标签' : activeTag) +
+        (q ? ' · 关键词“' + searchInput.value.trim() + '”' : '') + ' · 共 ' + shown + ' 个方案';
+    }else{
+      hint.hidden = true;
+    }
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* ---------- like / fav / copy ---------- */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+    if(btn.hasAttribute('data-like')){
+      var num = btn.querySelector('.num');
+      var ic = btn.querySelector('.ic');
+      var on = btn.classList.toggle('is-on');
+      var cur = parseInt(num.textContent, 10);
+      num.textContent = on ? cur + 1 : cur - 1;
+      ic.textContent = on ? '♥' : '♡';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已点赞，感谢支持' : '已取消点赞');
+    }
+    if(btn.hasAttribute('data-fav')){
+      var favOn = btn.classList.toggle('is-on');
+      btn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      toast(favOn ? '已加入收藏' : '已取消收藏');
+    }
+    if(btn.hasAttribute('data-copy')){
+      var payload = btn.getAttribute('data-copy') + ' · 预约勘测请拨打 400-118-6650';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(payload).then(function(){
+          toast('方案信息已复制到剪贴板');
+        }, function(){
+          toast('复制失败，请手动记录方案名称');
+        });
+      }else{
+        toast('当前浏览器不支持自动复制');
+      }
+    }
+  });
+
+  /* ---------- review expand ---------- */
+  document.querySelectorAll('[data-review-toggle]').forEach(function(b){
+    b.addEventListener('click', function(){
+      var extra = b.nextElementSibling;
+      var open = extra.classList.toggle('is-open');
+      b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      b.textContent = open ? '收起' : '展开更多';
+    });
+  });
+
+  /* ---------- faq ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var open = item.classList.toggle('is-open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- cta form ---------- */
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('ctaPhone');
+    var v = input.value.replace(/\s|-/g,'');
+    if(!/^1[3-9]\d{9}$/.test(v)){
+      toast('请输入正确的 11 位手机号码');
+      input.focus();
+      return;
+    }
+    toast('预约信息已提交，顾问将尽快与您联系');
+    input.value = '';
+  });
+
+  /* ---------- back to top ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('is-show'); }
+    else{ backTop.classList.remove('is-show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- reveal on scroll ---------- */
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('is-in');
+          obs.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.08});
+    document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  /* ---------- nav current section ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return id && id.length > 1 ? document.querySelector(id) : null;
+  });
+  if('IntersectionObserver' in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){
+            navLinks.forEach(function(l){ l.removeAttribute('aria-current'); });
+            navLinks[idx].setAttribute('aria-current','true');
+          }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) navObs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
